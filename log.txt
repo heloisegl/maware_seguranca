@@ -1,0 +1,6 @@
+Testando ferramenta, apresentação, aula de segurança computacionalTESTE_SEGURANÇA
+
+============================================================
+  Sessão encerrada: 2026-06-14 22:52:15
+  Teclas capturadas: 83  |  Duração: 64.1s
+============================================================

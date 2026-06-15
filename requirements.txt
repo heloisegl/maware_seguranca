@@ -1,0 +1,6 @@
+# Dependências do Keylogger Educacional
+
+# Captura de Teclado
+pynput==1.7.7
+
+# Nota: tkinter, threading, pathlib e datetime são nativos do Python.
